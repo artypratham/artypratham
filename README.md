@@ -24,7 +24,7 @@
 
 **Backend & APIs**
 
-* .NET Core 8.0
+* .NET Core10.0
 * Node.js
 * FastAPI
 
